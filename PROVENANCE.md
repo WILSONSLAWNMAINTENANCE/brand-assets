@@ -47,6 +47,20 @@ keeps the link from the new name to the old.
 | <img src="assets/icons/flame.svg" width="16" height="16" alt=""> | `firewood-delivery-dump-trailer.jpg` | a firewood delivery tipping from the dump trailer | `480873464_…_n.jpg` |
 | <img src="assets/icons/cloud.svg" width="16" height="16" alt=""> | `snow-plow-truck-clearing-a-lot.jpg` | the plow truck clearing a snowy lot | `481466717_…_n.jpg` |
 
+## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> What is in `logo/clear/`
+
+Made on 2026-12-08 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) for Christopher, so the business's
+mark can sit at the foot of a printed page, or on any plain page, with nothing square behind it. Nothing was redrawn
+or recoloured. Each is a picture of the mark with its ground taken away, cut to the mark, made square and scaled.
+
+| | File | Shows | Made from |
+|---|---|---|---|
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/wilsons-lawn-crest-clear-1024.png`, `-256.png`, `-64.png` | the crest (the tree and spade, the name on its banner, "Keeping it green") with a clear ground | the crest picture, 1312×1199 on black, that Christopher brought on 2026-12-08 (the picture itself is not in this repository yet). The black round the crest was taken away; the crest's own dark panels stay, because the outline of the crest was found first and the ground was never let inside it |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/wilsons-lawn-round-logo-clear-1024.png`, `-256.png`, `-64.png` | the round logo on its black disc, with the white corners taken away | `photos/logo-round-keeping-it-green.jpg`, 1000×1000; the 1024 px file is a little larger than the source |
+
+**What could not be done:** the crest is a rendered picture, with light, shading and texture, so there is no honest
+way to make it a drawing (SVG) without redrawing it. That waits for the business's own master file.
+
 ## <img src="assets/icons/eye.svg" width="24" height="24" alt=""> Held back, for Christopher's word
 
 Three of the 34 pictures show people rather than the work. The house rule for these pages is that nothing about family
