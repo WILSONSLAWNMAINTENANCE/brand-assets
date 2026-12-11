@@ -81,8 +81,8 @@ are unchanged:
 [`photos/logo-round-keeping-it-green.jpg`](photos/logo-round-keeping-it-green.jpg) (the two fingerprints are equal:
 `b4767b71…bd9ac92`). So no second copy was made.
 
-`PUBLIC-LANE-MEDIA.txt` lists `logo/clear/`, not `logo/`. The two crest files above are pictures outside a listed
-folder, so the tripwire holds them until a person lists `logo` too.
+`PUBLIC-LANE-MEDIA.txt` lists `logo/` too, since 2026-12-11: Christopher approved the crest's source files as well
+("Sources too").
 
 **What could not be done:** the crest is a rendered picture, with light, shading and texture, so there is no honest
 way to make it a drawing (SVG) without redrawing it. That waits for the business's own master file.

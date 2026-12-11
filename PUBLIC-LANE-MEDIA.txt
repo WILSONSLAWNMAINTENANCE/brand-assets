@@ -13,3 +13,4 @@ photos
 
 approved by Christopher Wilson | 2026-12-11
 logo/clear
+logo
