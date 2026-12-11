@@ -48,6 +48,7 @@ brand-assets/
 ├── PROVENANCE.md          ← where every picture came from, and the three held back
 ├── PUBLIC-LANE-MEDIA.txt  ← the folder of pictures a person approved for the public lane
 ├── photos/                ← 31 pictures, named for what they show
+├── logo/                  ← the crest as Christopher brought it, on black (.jpg and .webp)
 └── logo/clear/            ← the crest and the round logo with a clear ground, at 1024, 256 and 64 px
 ```
 
