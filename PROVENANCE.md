@@ -47,6 +47,46 @@ keeps the link from the new name to the old.
 | <img src="assets/icons/flame.svg" width="16" height="16" alt=""> | `firewood-delivery-dump-trailer.jpg` | a firewood delivery tipping from the dump trailer | `480873464_…_n.jpg` |
 | <img src="assets/icons/cloud.svg" width="16" height="16" alt=""> | `snow-plow-truck-clearing-a-lot.jpg` | the plow truck clearing a snowy lot | `481466717_…_n.jpg` |
 
+## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> What is in `logo/clear/`
+
+Made on 2026-12-08 by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) for Christopher, so the business's
+mark can sit at the foot of a printed page, or on any plain page, with nothing square behind it. Nothing was redrawn
+or recoloured. Each is a picture of the mark with its ground taken away, cut to the mark, made square and scaled.
+
+| | File | Shows | Made from |
+|---|---|---|---|
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/wilsons-lawn-crest-clear-1024.png`, `-256.png`, `-64.png` | the crest (the tree and spade, the name on its banner, "Keeping it green") with a clear ground | the crest picture, 1312×1199 on black, that Christopher brought on 2026-12-08 (since 2026-12-11 it is here as `logo/wilsons-lawn-maintenance-crest.jpg`, below). The black round the crest was taken away; the crest's own dark panels stay, because the outline of the crest was found first and the ground was never let inside it |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/clear/wilsons-lawn-round-logo-clear-1024.png`, `-256.png`, `-64.png` | the round logo on its black disc, with the white corners taken away | `photos/logo-round-keeping-it-green.jpg`, 1000×1000; the 1024 px file is a little larger than the source |
+
+## <img src="assets/icons/sparkles.svg" width="24" height="24" alt=""> What is in `logo/`
+
+Christopher added the crest to this folder by hand on 2026-12-08, as two files. On 2026-12-11 a helper (Alfred ·
+ClaudeCodeCLI · Anthropic [Fable-5.2]) copied both onto this branch under plain names: lower case, hyphens, no
+apostrophe and no spaces, so every tool can read them. Each copy is byte for byte the file Christopher added. His
+own two files were not moved or changed.
+
+| | File | Shows | Was |
+|---|---|---|---|
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/wilsons-lawn-maintenance-crest.jpg` | the crest (the tree and spade, the name on its banner, "Keeping it green") on black, 1312×1199 | `Wilson’s Lawn Maintenance Crest.jpg` |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/wilsons-lawn-maintenance-crest.webp` | the same crest as a WebP file, 1312×1199 | `Wilson’s Lawn Maintenance Crest.webp` |
+
+The original names hold a typographic apostrophe (’) and spaces. Fingerprints (SHA-256), so anyone can tell the files
+are unchanged:
+
+- `wilsons-lawn-maintenance-crest.jpg`: `d77b93921ffe4f19afe8d8839f133039211c3eed6992ac029865a9b924a61e29`
+- `wilsons-lawn-maintenance-crest.webp`: `1dfa17598eb586eb4d7a63e8fbdc1d49ced724af5d3d2b65e118699859c450ec`
+
+**One file was not added a second time.** The same folder also held the round logo under its Facebook name,
+`278639201_…_n.jpg`. It is byte for byte the picture already here as
+[`photos/logo-round-keeping-it-green.jpg`](photos/logo-round-keeping-it-green.jpg) (the two fingerprints are equal:
+`b4767b71…bd9ac92`). So no second copy was made.
+
+`PUBLIC-LANE-MEDIA.txt` lists `logo/` too, since 2026-12-11: Christopher approved the crest's source files as well
+("Sources too").
+
+**What could not be done:** the crest is a rendered picture, with light, shading and texture, so there is no honest
+way to make it a drawing (SVG) without redrawing it. That waits for the business's own master file.
+
 ## <img src="assets/icons/eye.svg" width="24" height="24" alt=""> Held back, for Christopher's word
 
 Three of the 34 pictures show people rather than the work. The house rule for these pages is that nothing about family
@@ -61,6 +101,6 @@ says what it is.
 
 - <img src="assets/icons/users.svg" width="16" height="16" alt=""> The photos show finished work at customers' homes. **No customer is named anywhere here, and none should be.** The pictures were public on the business's own page before they were here.
 - <img src="assets/icons/presentation.svg" width="16" height="16" alt=""> The cover and the two flyers are the business's own marketing, as it printed them, phone and email included. They are pictures; nothing on them is retyped here.
-- <img src="assets/icons/scan-search.svg" width="16" height="16" alt=""> `PUBLIC-LANE-MEDIA.txt` names `photos/` as a folder a person approved for the public lane, so the tripwire that reads every file lets these pictures through on their bytes, not on trust ([SOP-OPS-003](https://github.com/WILSONSLAWNMAINTENANCE/ops-standard-operating-procedures-public/blob/main/OPS/SOP-OPS-003-private-houses-everything-public-lanes-witness.md)).
+- <img src="assets/icons/scan-search.svg" width="16" height="16" alt=""> `PUBLIC-LANE-MEDIA.txt` names `photos/` (and, since 2026-12-11, `logo/clear/`) as a folder a person approved for the public lane, so the tripwire that reads every file lets these pictures through on their bytes, not on trust ([SOP-OPS-003](https://github.com/WILSONSLAWNMAINTENANCE/ops-standard-operating-procedures-public/blob/main/OPS/SOP-OPS-003-private-houses-everything-public-lanes-witness.md)).
 
 <sub>Read in and named by Alfred for Christopher on 2026-11-04. Icons: Lucide (ISC).</sub>
