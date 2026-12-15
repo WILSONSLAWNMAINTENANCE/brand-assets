@@ -49,6 +49,7 @@ brand-assets/
 ├── PUBLIC-LANE-MEDIA.txt  ← the folder of pictures a person approved for the public lane
 ├── photos/                ← 31 pictures, named for what they show
 ├── logo/                  ← the crest as Christopher brought it, on black (.jpg and .webp)
+│   └── wilsons-lawn-maintenance-crest-redraw.svg ← a vector redraw for the business to accept; the original stays the mark (flat colours: shading, bevels and leaf texture simplified)
 └── logo/clear/            ← the crest and the round logo with a clear ground, at 1024, 256 and 64 px
 ```
 
