@@ -61,6 +61,20 @@ brand-assets/
 
 Nothing here is a customer's name or address. A picture of a finished yard is a picture of the work.
 
+## <img src="assets/icons/files.svg" width="24" height="24" alt=""> The phone icon: what is live, and how to pick again
+
+Since 17 December 2026 (Christopher: "shall be applied and we can alway show a history and revert to pick again"),
+`wilsonslawnmaintenance.github.io` shows a phone icon of its own, and gives Android a picture to fill its shape (`manifest.webmanifest`).
+Both offers are kept here, in [`logo/phone/`](logo/phone/), at 180, 192 and 512 px:
+
+- **live:** `crest-on-tint-*.png`: the crest on the lime tint `#ecfccb` (Christopher, Dec 14: "'the other way' is easier to see");
+- **kept:** `crest-on-deep-*.png`: the crest on the deep green `#365314`, the tab tile's own ground (the first page's proposal).
+
+**To pick again,** copy the other offer over the house's four files, in `wilsonslawnmaintenance.github.io`: its `-180.png` over
+`apple-touch-icon.png`, its `-192.png` over `icon-192.png`, and its `-512.png` over both `icon-512.png` and
+`icon-maskable-512.png`. Nothing else changes. **What was there before:** before 17 December 2026 the house named no phone icon (a phone showed a screenshot of the page); the tab was, and still is, the sprout tile (`assets/favicon.svg` in the house), since the crest's words cannot be read at 16 px. Every choice here waits on
+the business's word.
+
 ## <img src="assets/icons/shapes.svg" width="24" height="24" alt=""> Palette
 
 **The logo**, sampled from the JPEG above, so close rather than official: a master file or the printer's specs would
