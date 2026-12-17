@@ -69,6 +69,7 @@ own two files were not moved or changed.
 |---|---|---|---|
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/wilsons-lawn-maintenance-crest.jpg` | the crest (the tree and spade, the name on its banner, "Keeping it green") on black, 1312×1199 | `Wilson’s Lawn Maintenance Crest.jpg` |
 | <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/wilsons-lawn-maintenance-crest.webp` | the same crest as a WebP file, 1312×1199 | `Wilson’s Lawn Maintenance Crest.webp` |
+| <img src="assets/icons/sparkles.svg" width="16" height="16" alt=""> | `logo/wilsons-lawn-maintenance-crest-redraw.svg` | a vector redraw of the crest in six flat colours, measured from `logo/wilsons-lawn-maintenance-crest.jpg` by a helper (Alfred · ClaudeCodeCLI · Anthropic [Opus-5.5]) on 2026-12-14, for the business to accept or refuse; the original stays the mark | a new file |
 
 The original names hold a typographic apostrophe (’) and spaces. Fingerprints (SHA-256), so anyone can tell the files
 are unchanged:
